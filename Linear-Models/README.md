@@ -21,7 +21,7 @@ A "spray-on" tyre treatment is applied once to a tyre. This project investigates
   - distance travelled (km)
   - tread depth
 - Columns in the spreadsheet: `day`, `numshocksFL/FR/BL/BR`, `distances`, `treadmeasureFL/FR/BL/BR`.
-- Tread depth values (e.g. 0.00992) appear to be recorded in metres. **[TO CONFIRM: units]**
+- Tread depth values (e.g. 0.00992) recorded in metres.
 
 ## Methods
 
@@ -29,7 +29,7 @@ A "spray-on" tyre treatment is applied once to a tyre. This project investigates
 2. **Normality check:** Q-Q plot, then a Shapiro-Wilk test on the standardised tread measure.
 3. **Hypothesis test:** because the data was not normal, a **Wilcoxon rank-sum test** (one-sided, "greater") compared tread depth between the treated and untreated groups.
 4. **Regression:** a multiple linear regression of tread wear on distance travelled, number of shocks, and a treatment indicator, to estimate the treatment effect while accounting for the other two factors.
-   - How tread wear was calculated: **[TO CONFIRM: e.g. starting depth minus current depth]**
+   - How tread wear was calculated: Linear Regression
 
 ## Results
 
@@ -68,7 +68,7 @@ I want to be upfront about the weaknesses of this analysis:
 ## How to run
 
 1. Unzip `01_Project_Tyres_D.xlsx.zip`.
-2. Install the libraries the code imports. **[TO CONFIRM against the imports at the top of the .py file; likely pandas, numpy, scipy, statsmodels, matplotlib]**
+2. Install the libraries the code imports. **[The imports at the top of the .py file; pandas, numpy, scipy, statsmodels, matplotlib]**
 3. Run `Code_Python Project.py` and make sure the data file path in the script matches where you saved the spreadsheet.
 
 ---
